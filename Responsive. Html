@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Startup Landing Page</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Features */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+    padding: 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 20px;
+    background: #eee;
+}
+
+.testimonial {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MyStartup</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to My Startup</h2>
+    <p>We provide amazing solutions for your business</p>
+</section>
+
+<section class="features">
+    <div class="feature-box">
+        <h3>Fast</h3>
+        <p>Our service is super fast</p>
+    </div>
+    <div class="feature-box">
+        <h3>Reliable</h3>
+        <p>Always available and secure</p>
+    </div>
+    <div class="feature-box">
+        <h3>Easy</h3>
+        <p>User-friendly interface</p>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial">
+        <p>"Great service!" - User A</p>
+    </div>
+    <div class="testimonial">
+        <p>"Loved it!" - User B</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MyStartup. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
+OUTPUT :
+--------------------------------------------------
+| MyStartup        Home  Features  Contact        |
+--------------------------------------------------
+
+        Welcome to My Startup
+   We provide amazing solutions for your business
+
+--------------------------------------------------
+|  Fast       |  Reliable   |   Easy              |
+|  Service    |  Secure     |   User Friendly     |
+--------------------------------------------------
+
+Testimonials
+"Great service!" - User A
+"Loved it!" - User B
+
+--------------------------------------------------
+| © 2026 MyStartup                                |
+--------------------------------------------------
